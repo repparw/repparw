@@ -1,14 +1,19 @@
 # Ulises Britos
 
-**Linux systems · Infrastructure automation · Troubleshooting**
+**Linux infrastructure · Backend development · Automation**
 
-I build and run Linux infrastructure, automate repetitive work, and troubleshoot systems, networks, and services. Most of my hands-on experience comes from running my own NixOS fleet and contributing fixes to open-source projects.
+I run three Linux hosts, maintain a Terraform provider for TP-Link routers, and contribute Rust and Go code to open-source projects. I’m based in Argentina and open to remote work in backend development, infrastructure, automation, and technical support.
 
-**Looking for remote work** in Linux infrastructure, DevOps and automation, IT operations, implementation, or technical support. Based in Argentina.
+[Résumé](https://cv.repparw.com/) · [LinkedIn](https://www.linkedin.com/in/ubritos/) · [Linux and API troubleshooting examples](projects/technical-evidence.md)
 
-[Résumé](https://cv.repparw.com/) · [LinkedIn](https://www.linkedin.com/in/ubritos/)
+## Merged contributions
 
-**[Technical examples](projects/technical-evidence.md):** three short cases, each linked to its source: a Linux service failure, monitoring and recovery, and a stateful API integration.
+- [Moonshine · Rust](https://github.com/hgaiser/moonshine/pull/250) — Fixed a loop that used a full CPU core when the UDP send buffer filled. The sender now waits for space before it retries.
+- [Wealthfolio · Rust](https://github.com/wealthfolio/wealthfolio/pull/2916) — Added Yahoo Finance bond prices. Converted current and historical quotes to unit prices and tested that stock prices stayed unchanged.
+- [cliamp · Go](https://github.com/bjarneo/cliamp/pull/592) — Fixed a restart failure when another process reused an old process ID. Added tests for simultaneous starts.
+- [Nixpkgs · Nix](https://github.com/NixOS/nixpkgs/pull/603291) — Fixed CUDA detection in Open MPI and added a check that the build enables CUDA when requested.
+
+[More merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Arepparw+-user%3Arepparw&type=pullrequests)
 
 ## Selected work
 
@@ -30,7 +35,7 @@ A Python (Pyvider) provider that manages DHCP reservations and port-forwarding r
 - Optional RSA authentication-key pinning, plus a read-only inventory tool.
 - Unit tests and Terraform lifecycle tests, with standalone builds for Linux, macOS, and Windows.
 
-**Status:** v0.1.0 is [released on GitHub](https://github.com/repparw/terraform-provider-tplink/releases/tag/v0.1.0) and listed in the [Terraform Registry](https://registry.terraform.io/providers/repparw/tplink/latest) and [OpenTofu Registry](https://search.opentofu.org/provider/repparw/tplink/latest).
+[Release v0.2.0](https://github.com/repparw/terraform-provider-tplink/releases/tag/v0.2.0) · [Terraform Registry](https://registry.terraform.io/providers/repparw/tplink/latest) · [OpenTofu Registry](https://search.opentofu.org/provider/repparw/tplink/latest)
 
 [Implementation and tests](https://github.com/repparw/terraform-provider-tplink/tree/main/python) · [Case study](projects/tplink-provider.md)
 
@@ -40,12 +45,8 @@ Version-controlled dashboards and runbooks for fleet monitoring, alerts, and con
 
 [Dashboards and runbooks](https://github.com/repparw/grafana)
 
-## Open-source work
+## Tools
 
-I contribute fixes, testing, and reviews to projects in Linux packaging, developer tools, and game streaming. [See my pull requests](https://github.com/search?q=is%3Apr+author%3Arepparw&type=pullrequests).
-
-## Skills
-
-- **Systems:** Linux, NixOS, systemd, containers, DNS, HTTP/TLS, networking, SSO
-- **Automation and development:** Python, Bash, Nix, Terraform/OpenTofu, GitHub Actions
-- **Operations:** Grafana, Prometheus-compatible metrics, Restic, SOPS, CI/CD, troubleshooting
+- **Development** · Rust, Go, Python, Bash, Nix
+- **Systems** · Linux, NixOS, systemd, containers, DNS, HTTP/TLS, SSH
+- **Automation and operations** · Terraform, OpenTofu, GitHub Actions, Grafana, Prometheus, Restic, SOPS
