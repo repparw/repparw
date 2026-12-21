@@ -2,7 +2,7 @@
 
 **Linux infrastructure · Backend development · Automation**
 
-I run three Linux hosts, maintain a Terraform provider for TP-Link routers, and contribute Rust and Go code to open-source projects. I’m based in Argentina and open to remote work in backend development, infrastructure, automation, and technical support.
+I run three NixOS hosts, maintain a Terraform provider for TP-Link routers, and contribute Rust and Go code to open-source projects. I'm based in Argentina and open to remote work in backend development, infrastructure, automation, and technical support.
 
 [Résumé](https://cv.repparw.com/) · [LinkedIn](https://www.linkedin.com/in/ubritos/) · [Linux and API troubleshooting examples](projects/technical-evidence.md)
 
